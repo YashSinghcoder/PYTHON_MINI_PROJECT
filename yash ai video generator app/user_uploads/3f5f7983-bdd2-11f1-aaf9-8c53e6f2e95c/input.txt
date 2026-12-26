@@ -1,0 +1,2 @@
+file 'pic4.png'
+duration 1
